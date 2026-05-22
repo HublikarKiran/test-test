@@ -37,6 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    "appone.apps.ApponeConfig",
+    "apptwo.apps.ApptwoConfig"
 ]
 
 MIDDLEWARE = [
